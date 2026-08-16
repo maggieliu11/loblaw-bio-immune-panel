@@ -10,7 +10,7 @@ make pipeline    # builds cell_count.db, runs Parts 1-4, writes output/
 make dashboard   # starts the dashboard at http://localhost:5000
 ```
 
-**Dashboard link:** 
+**Dashboard link:** https://super-duper-space-enigma-5gvqqxpv7xw4fpgq4-5000.app.github.dev/
 
 ## Layout
 
