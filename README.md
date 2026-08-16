@@ -11,6 +11,9 @@ make dashboard   # starts the dashboard at http://localhost:5000
 ```
 
 **Dashboard link:** https://super-duper-space-enigma-5gvqqxpv7xw4fpgq4-5000.app.github.dev/
+*(This link is from a live Codespaces session and may expire when the
+session ends. Running `make dashboard` in a fresh Codespace will generate
+a new working link.)*
 
 ## Layout
 
